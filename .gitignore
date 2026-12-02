@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv_ci/
+reportes_ci/
+selenium-tests/target/
+.idea/
+*.iml
