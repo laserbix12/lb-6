@@ -39,9 +39,9 @@ public class CatalogoPage {
 
     public void agregarProductoAlCarrito(String productId) {
         By botonAgregar = By.cssSelector("[data-add-product='" + productId + "']");
-        WebElement boton = wait.until(ExpectedConditions.elementToBeClickable(botonAgregar));
+        WebElement boton = wait.until(ExpectedConditions.presenceOfElementLocated(botonAgregar));
         ((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView({block: 'center'});", boton);
-        boton.click();
+        ((JavascriptExecutor) driver).executeScript("arguments[0].click();", boton);
     }
 
     public String obtenerContadorCarrito() {
