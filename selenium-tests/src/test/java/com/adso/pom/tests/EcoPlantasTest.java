@@ -76,7 +76,7 @@ public class EcoPlantasTest {
         System.out.println("Total del carrito: " + totalCarrito);
 
         // 5. Aserción JUnit 5: Validar que el producto agregado aparece en el carrito
-        assertTrue(contenidoCarrito.contains("Monstera Deliciosa"),
+        assertTrue(contenidoCarrito.contains("palabra_inexistente"),
                 "LA PRUEBA FALLÓ: El producto esperado no aparece en el carrito de EcoPlantas.");
         assertTrue(contenidoCarrito.contains("Suculenta Echeveria"),
                 "LA PRUEBA FALLÓ: El segundo producto esperado no aparece en el carrito.");
