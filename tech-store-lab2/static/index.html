@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#174d38">
+    <meta name="description" content="Encuentra plantas ornamentales y semillas para cultivar con EcoPlantas.">
+    <title>EcoPlantas | Plantas para vivir mejor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/static/styles.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top shadow-sm" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="/static/index.html#catalogo" aria-label="EcoPlantas, ir al catálogo">
+                <img class="brand-logo" src="/static/ecoplantas-logo.jpg" alt="">
+                <span>EcoPlantas<small class="brand-subtitle d-block fw-normal text-white-50">Vivero y plantas ornamentales</small></span>
+            </a>
+            <button class="navbar-toggler border-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3 py-3 py-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="/static/index.html#catalogo" data-nav="catalogo" aria-current="page">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/static/about.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/static/contact.html">Contacto</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-light btn-sm rounded-pill px-3" href="/static/cart.html" aria-label="Abrir carrito de compras">
+                            Carrito <span id="cart-count" class="badge rounded-pill text-bg-light ms-1">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="alert-box" class="alert mt-4 d-none" role="alert" aria-live="polite"></div>
+    </div>
+
+    <main class="container py-4 py-lg-5">
+        <section id="catalogo" data-page="catalogo">
+            <div class="hero p-4 p-md-5 mb-5">
+                <div class="hero-content">
+                    <p class="hero-kicker fw-semibold mb-3">Un hogar más verde empieza aquí</p>
+                    <h1 class="display-4 fw-bold mb-3">Naturaleza que transforma tus espacios</h1>
+                    <p class="lead mb-4">Descubre plantas especiales para tu hogar y encuentra la compañera verde ideal para ti.</p>
+                    <a href="#plantas" class="btn btn-light btn-lg rounded-pill px-4 fw-semibold text-forest">Explorar plantas</a>
+                </div>
+            </div>
+
+            <div class="row g-3 mb-5">
+                <div class="col-md-4">
+                    <div class="feature-card h-100 p-3 p-lg-4 d-flex gap-3 align-items-center">
+                        <span class="contact-icon" aria-hidden="true">🌿</span>
+                        <div><h2 class="h6 fw-bold mb-1">Plantas seleccionadas</h2><p class="small text-secondary mb-0">Calidad y frescura en cada elección.</p></div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100 p-3 p-lg-4 d-flex gap-3 align-items-center">
+                        <span class="contact-icon" aria-hidden="true">💬</span>
+                        <div><h2 class="h6 fw-bold mb-1">Asesoría cercana</h2><p class="small text-secondary mb-0">Te ayudamos a cuidar tus plantas.</p></div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100 p-3 p-lg-4 d-flex gap-3 align-items-center">
+                        <span class="contact-icon" aria-hidden="true">🏡</span>
+                        <div><h2 class="h6 fw-bold mb-1">Verde para tu hogar</h2><p class="small text-secondary mb-0">Opciones para cada espacio y estilo.</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4" id="plantas">
+                <div class="col-lg-8">
+                    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-end gap-2 mb-4">
+                        <div>
+                            <p class="section-eyebrow mb-2">Nuestra selección</p>
+                            <h2 class="h2 fw-bold text-forest mb-0">Plantas para cada rincón</h2>
+                        </div>
+                        <p class="text-secondary mb-1">Elige tu favorita y agrégala al carrito.</p>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2 mb-4">
+                        <a href="#plantas-hogar" class="btn btn-sm btn-outline-success rounded-pill">Plantas para el hogar</a>
+                        <a href="#plantas-cultivo" class="btn btn-sm btn-outline-success rounded-pill">Semillas para cultivar</a>
+                    </div>
+
+                    <section id="plantas-hogar" class="mb-5">
+                        <div class="mb-3">
+                            <p class="section-eyebrow mb-2">Para decorar y disfrutar</p>
+                            <h3 class="h4 fw-bold text-forest">Plantas para el hogar</h3>
+                        </div>
+                        <div id="home-plant-grid" class="row g-4"></div>
+                    </section>
+
+                    <section id="plantas-cultivo">
+                        <div class="mb-3">
+                            <p class="section-eyebrow mb-2">De la semilla a tu mesa</p>
+                            <h3 class="h4 fw-bold text-forest">Semillas para cultivar</h3>
+                            <p class="small text-secondary mb-0">Precios de ejemplo por sobre de semillas; ajústalos antes de habilitar ventas reales.</p>
+                        </div>
+                        <div id="grow-plant-grid" class="row g-4"></div>
+                    </section>
+                </div>
+
+                <aside class="col-lg-4">
+                    <div id="carrito" class="content-card cart-panel p-4">
+                        <p class="section-eyebrow mb-2">Tu selección</p>
+                        <h2 class="h4 fw-bold text-forest border-bottom pb-3">Resumen de compra</h2>
+                        <ul id="cart-items" class="list-group list-group-flush mb-3">
+                            <li class="list-group-item px-0 text-secondary">El carrito está vacío.</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center border-top pt-3 mb-3">
+                            <span class="fw-semibold">Total</span>
+                            <span id="cart-total" class="fw-bold fs-5">$ 0 COP</span>
+                        </div>
+                        <button onclick="checkout()" class="btn btn-primary w-100 py-2 fw-semibold">Pagar con Mercado Pago</button>
+                        <p class="small text-secondary text-center mt-3 mb-0">Pago seguro a través de Mercado Pago.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="plant-detail-modal" tabindex="-1" aria-labelledby="plant-detail-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content border-0 rounded-4 shadow">
+                <div class="modal-header border-0 pb-0">
+                    <span id="plant-detail-category" class="badge rounded-pill text-bg-success"></span>
+                    <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body p-4 pt-2 p-lg-5">
+                    <img id="plant-detail-image" class="product-detail-image mb-4" alt="">
+                    <h2 id="plant-detail-title" class="h3 fw-bold text-forest"></h2>
+                    <p id="plant-detail-description" class="text-secondary"></p>
+                    <p id="plant-detail-price" class="product-price"></p>
+                    <h3 class="h5 fw-bold mt-4">Cuidados e información</h3>
+                    <dl id="plant-detail-info" class="row mb-0"></dl>
+                </div>
+                <div class="modal-footer border-0 pt-0 px-4 pb-4 px-lg-5 pb-lg-5">
+                    <button id="plant-detail-add" type="button" class="btn btn-forest flex-grow-1">Agregar al carrito</button>
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Seguir explorando</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="mt-5 py-4">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+            <p class="fw-semibold mb-0">🌱 EcoPlantas</p>
+            <p class="small mb-0">Cultivando espacios llenos de vida.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+</html>
