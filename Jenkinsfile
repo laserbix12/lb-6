@@ -32,7 +32,8 @@ pipeline {
                     python3 -m venv venv_ci
                     . venv_ci/bin/activate
                     pip install --quiet -r tech-store-lab2/requirements
-                    python -m unittest discover -s tech-store-lab2 -p "test_*.py" -v
+                    cd tech-store-lab2
+                    python -m unittest discover -p "test_*.py" -v
                 '''
             }
         }
